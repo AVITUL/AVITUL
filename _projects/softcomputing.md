@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Softcomputing : GA, PSO and Mathematical Optimization
+title: "Softcomputing : GA, PSO and Mathematical Optimization"
 description: Feb 2017 - Apr 2017
 importance: 9
 category: work
